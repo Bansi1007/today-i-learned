@@ -1,4 +1,4 @@
- class Demo extends Thread {
+class Demo extends Thread {
 
     @Override
     public void run() {
