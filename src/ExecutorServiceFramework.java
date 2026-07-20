@@ -3,24 +3,21 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 
-//The ExecutorService interface extends Executor by adding methods that help manage and control the execution of threads.
 class Message2 {
     synchronized   void waitForMessage() throws InterruptedException {
         System.out.println("Waiting for Notification");
-        //In Java, the wait() method is used for inter-thread communication, allowing threads to coordinate execution.
-        // It pauses a thread and releases the lock so that other threads can perform tasks.
-        // The thread resumes only when notified using notify() or notifyAll().
         wait();
         System.out.println("Notification Received");
     }
 
     synchronized void sendMsg() {
         System.out.println("Sending Notification");
-        //The notify() method in Java is used for inter-thread communication to wake up a thread that is waiting on an object’s monitor.
         notify();
     }
 }
 
+
+//The ExecutorService interface extends Executor by adding methods that help manage and control the execution of threads.
 public class ExecutorServiceFramework extends Thread {
     static void main(String[] args) throws InterruptedException {
         Message m1 = new Message();
