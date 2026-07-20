@@ -10,7 +10,7 @@
 
 //Real-world Example
 //Imagine multiple computers connected to a single printer:
-//
+
 //If two computers send print jobs simultaneously, the printer might mix their outputs and that leads to invalid results.
 //Similarly, threads accessing the same resource without coordination can produce inconsistent data.
 class Message {
